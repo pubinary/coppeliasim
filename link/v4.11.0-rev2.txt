@@ -1,0 +1,5 @@
+[2026-12-20T03:48:21.577Z]
+https://downloads.coppeliarobotics.com/V4_11_0_rev2/CoppeliaSim_Edu_V4_11_0_rev2_Ubuntu26_04.tar.xz
+https://downloads.coppeliarobotics.com/V4_11_0_rev2/CoppeliaSim_Edu_V4_11_0_rev2_Ubuntu24_04.tar.xz
+https://downloads.coppeliarobotics.com/V4_11_0_rev2/CoppeliaSim_Edu_V4_11_0_rev2_Win.zip
+https://downloads.coppeliarobotics.com/V4_11_0_rev2/CoppeliaSim_Edu_V4_11_0_rev2_Setup.exe
